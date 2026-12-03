@@ -225,7 +225,7 @@ public class DebugSettingsActivity extends UniversalFragment {
         items.add(UItem.asCheck(ID_VIDEO_QUALITIES, "Video qualities debug").setChecked(SharedConfig.debugVideoQualities));
         items.add(UItem.asShadow(null));
 
-        if (BuildVars.DEBUG_PRIVATE_VERSION) {
+        if (BuildVars.DEBUG_PRIVATE_VERSION || org.telegram.messenger.BuildConfig.DEBUG) {
             items.add(UItem.asHeader("Network"));
             items.add(UItem.asCheck(ID_MTPROTO_RUST_ENGINE, "MTProto engine: Rust").setChecked(SharedSettings.mtprotoRustEngine.get()));
             items.add(UItem.asShadow(null));
